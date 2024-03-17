@@ -1,0 +1,4 @@
+https://realpython.com/python-string-contains-substring/
+
+https://www.geeksforgeeks.org/python-accessing-key-value-in-dictionary/
+
